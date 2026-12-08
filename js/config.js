@@ -5,7 +5,8 @@
  * (datos ficticios en memoria; nada se guarda).
  * ===================================================================== */
 window.TAVI_CONFIG = {
-  API_URL: '',
+  API_URL: 'https://script.google.com/macros/s/AKfycbyWohLLCUbPbNZj7C47HUz3nn6wsNi6N_Hy_aERrM-bURIZiqmUKVyLCB8hnadpm2T_/exec
+',
   HOSPITAL: 'Hospital Nacional El Salvador',
   SERVICIO: 'Servicio de Cardiología',
   // Cierre de sesión automático tras minutos sin actividad (equipos compartidos)
